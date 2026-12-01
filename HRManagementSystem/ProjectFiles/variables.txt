@@ -1,0 +1,156 @@
+﻿HR MANAGEMENT SYSTEM
+PHASE ONE: OPERATIONS AND VARIABLE DECLARATION
+
+NAMING CONVENTION:
+We will use camelCase for variable names.
+Variable names should be meaningful and easy to understand.
+
+==================================================
+1. LOGIN VARIABLES
+==================================================
+
+string username;
+// String is used because usernames contain letters,
+// numbers or special characters.
+
+string password;
+// String is used because passwords may contain letters,
+// numbers and special characters.
+
+string userRole;
+// String is used to store roles such as Admin or HR.
+
+bool isLoggedIn;
+// Boolean is used because login status is either true or false.
+
+
+==================================================
+2. EMPLOYEE VARIABLES
+==================================================
+
+int employeeId;
+// Integer is used because employee IDs are whole numbers.
+
+string employeeName;
+// String is used because names contain letters.
+
+string phoneNumber;
+// String is used because phone numbers may begin with zero
+// or contain a country code such as +254.
+
+string emailAddress;
+// String is used because email addresses contain letters,
+// numbers and symbols.
+
+string department;
+// String is used to store department names such as IT or HR.
+
+string jobTitle;
+// String is used to store an employee's job position.
+
+DateTime dateOfEmployment;
+// DateTime is used because it stores a date.
+
+string gender;
+// String is used to store a text category.
+
+
+==================================================
+3. ATTENDANCE VARIABLES
+==================================================
+
+int attendanceId;
+// Integer is used to identify an attendance record.
+
+int employeeId;
+// Integer is used to link attendance to an employee.
+
+DateTime attendanceDate;
+// DateTime is used to store the attendance date.
+
+DateTime timeIn;
+// DateTime is used to record the arrival time.
+
+DateTime timeOut;
+// DateTime is used to record the departure time.
+
+bool isPresent;
+// Boolean is used because an employee is either present or absent.
+
+string attendanceStatus;
+// String is used to store statuses such as Present, Absent or Late.
+
+
+==================================================
+4. LEAVE MANAGEMENT VARIABLES
+==================================================
+
+int leaveId;
+// Integer is used to identify a leave request.
+
+int employeeId;
+// Integer is used to identify the employee requesting leave.
+
+string leaveType;
+// String is used to store leave types such as Annual or Sick Leave.
+
+DateTime startDate;
+// DateTime is used to store the leave starting date.
+
+DateTime endDate;
+// DateTime is used to store the leave ending date.
+
+int leaveDays;
+// Integer is used because the number of leave days is a whole number.
+
+string leaveStatus;
+// String is used to store Pending, Approved or Rejected.
+
+string leaveReason;
+// String is used because the reason for leave is written in text.
+
+
+==================================================
+5. PAYROLL VARIABLES
+==================================================
+
+int payrollId;
+// Integer is used to identify a payroll record.
+
+int employeeId;
+// Integer is used to link payroll to an employee.
+
+decimal basicSalary;
+// Decimal is used because salary is money and may contain decimals.
+
+decimal allowances;
+// Decimal is used because allowances are monetary values.
+
+decimal deductions;
+// Decimal is used because deductions are monetary values.
+
+decimal netSalary;
+// Decimal is used because salary calculations require accurate
+// decimal values.
+
+DateTime payrollDate;
+// DateTime is used to record the date payroll is processed.
+
+string paymentStatus;
+// String is used to store Paid, Pending or Unpaid.
+
+
+==================================================
+PHASE ONE OPERATIONS
+==================================================
+
+1. User login and authentication.
+2. Register new employees.
+3. Update employee information.
+4. Record employee attendance.
+5. Track employee time in and time out.
+6. Apply for employee leave.
+7. Approve or reject leave requests.
+8. Calculate employee salaries.
+9. Calculate net salary.
+10. Record payroll payment status
